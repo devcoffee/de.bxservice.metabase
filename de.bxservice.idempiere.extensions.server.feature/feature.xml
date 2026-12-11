@@ -2,7 +2,7 @@
 <feature
       id="de.bxservice.idempiere.extensions.server.feature"
       label="de.bxservice.idempiere.extensions.server.feature"
-      version="0.1.0.qualifier"
+      version="14.0.0.qualifier"
       provider-name="BX Service">
 
    <description url="http://www.example.com/description">

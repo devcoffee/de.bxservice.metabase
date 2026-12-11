@@ -9,5 +9,6 @@
 		<relativePath>../de.bxservice.idempiere.extensions.parent/pom.xml</relativePath>
 	</parent>
 	<artifactId>de.bxservice.idempiere.extensions.server.feature</artifactId>
+	<version>14.0.0-SNAPSHOT</version>
 	<packaging>eclipse-feature</packaging>
 </project>
